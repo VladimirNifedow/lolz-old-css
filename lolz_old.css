@@ -1,0 +1,47 @@
+
+/* ==== LOLZ OLD DESIGN RESTORE CSS ==== */
+.discussionListItemOld {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #2d2d2d;
+  padding: 10px 0;
+  transition: background 0.2s;
+}
+.discussionListItemOld:hover {
+  background: #191919;
+}
+.discussionListItemOld .main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.discussionListItemOld .avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+}
+.discussionListItemOld .info h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.discussionListItemOld .threadTitle {
+  color: #fff;
+  text-decoration: none;
+}
+.discussionListItemOld .threadTitle:hover {
+  color: #00b37e;
+}
+.discussionListItemOld .meta {
+  color: #aaa;
+  font-size: 13px;
+}
+.discussionListItemOld .stats {
+  text-align: right;
+  font-size: 13px;
+  color: #bbb;
+}
+.discussionListItemOld .stats .likes,
+.discussionListItemOld .stats .replies {
+  line-height: 1.4;
+}
